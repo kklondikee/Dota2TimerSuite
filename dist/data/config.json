@@ -1,0 +1,162 @@
+{
+  "profiles": {
+    "5_upper": {
+      "name": "5 позиция (верх)",
+      "reminders": [
+        {
+          "name": "Стак (5 сек предупр.)",
+          "interval": 60,
+          "offset": 53,
+          "sound_path": "",
+          "line": "верх",
+          "side": "any",
+          "enabled": true,
+          "advance_notice": 5,
+          "min_start": 1
+        },
+        {
+          "name": "Отвод",
+          "interval": 60,
+          "offset": 18,
+          "sound_path": "",
+          "line": "верх",
+          "side": "any",
+          "enabled": true,
+          "advance_notice": 3,
+          "min_start": 1
+        },
+        {
+          "name": "Руна",
+          "interval": 120,
+          "offset": 120,
+          "sound_path": "",
+          "line": "any",
+          "side": "any",
+          "enabled": true,
+          "advance_notice": 10,
+          "min_start": 0
+        }
+      ]
+    },
+    "5_lower": {
+      "name": "5 позиция (низ)",
+      "reminders": [
+        {
+          "name": "Стак (5 сек предупр.)",
+          "interval": 60,
+          "offset": 53,
+          "sound_path": "",
+          "line": "низ",
+          "side": "any",
+          "enabled": false,
+          "advance_notice": 5,
+          "min_start": 1
+        },
+        {
+          "name": "Отвод",
+          "interval": 60,
+          "offset": 18,
+          "sound_path": "",
+          "line": "низ",
+          "side": "any",
+          "enabled": false,
+          "advance_notice": 3,
+          "min_start": 1
+        },
+        {
+          "name": "Руна",
+          "interval": 120,
+          "offset": 120,
+          "sound_path": "",
+          "line": "any",
+          "side": "any",
+          "enabled": false,
+          "advance_notice": 10,
+          "min_start": 0
+        }
+      ]
+    },
+    "4_upper": {
+      "name": "4 позиция (верх)",
+      "reminders": [
+        {
+          "name": "Стак (5 сек предупр.)",
+          "interval": 60,
+          "offset": 53,
+          "sound_path": "",
+          "line": "верх",
+          "side": "any",
+          "enabled": false,
+          "advance_notice": 5,
+          "min_start": 1
+        },
+        {
+          "name": "Отвод",
+          "interval": 60,
+          "offset": 18,
+          "sound_path": "",
+          "line": "верх",
+          "side": "any",
+          "enabled": false,
+          "advance_notice": 3,
+          "min_start": 1
+        },
+        {
+          "name": "Руна",
+          "interval": 120,
+          "offset": 120,
+          "sound_path": "",
+          "line": "any",
+          "side": "any",
+          "enabled": false,
+          "advance_notice": 10,
+          "min_start": 0
+        }
+      ]
+    },
+    "4_lower": {
+      "name": "4 позиция (низ)",
+      "reminders": [
+        {
+          "name": "Стак (5 сек предупр.)",
+          "interval": 60,
+          "offset": 53,
+          "sound_path": "",
+          "line": "низ",
+          "side": "any",
+          "enabled": false,
+          "advance_notice": 5,
+          "min_start": 1
+        },
+        {
+          "name": "Отвод",
+          "interval": 60,
+          "offset": 18,
+          "sound_path": "",
+          "line": "низ",
+          "side": "any",
+          "enabled": false,
+          "advance_notice": 3,
+          "min_start": 1
+        },
+        {
+          "name": "Руна",
+          "interval": 120,
+          "offset": 120,
+          "sound_path": "",
+          "line": "any",
+          "side": "any",
+          "enabled": false,
+          "advance_notice": 10,
+          "min_start": 0
+        }
+      ]
+    }
+  },
+  "volume": 1.0,
+  "show_instructions": true,
+  "widget_position": [
+    510,
+    328
+  ]
+}
